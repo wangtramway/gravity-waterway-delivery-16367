@@ -1,0 +1,11 @@
+200 index.html text/html
+200 reference/index.html text/html
+200 reference/physics.mjs text/javascript
+200 reference/app.mjs text/javascript
+200 reference/render.mjs text/javascript
+200 reference/styles.css text/css
+200 starter/index.html text/html
+200 starter/physics.mjs text/javascript
+200 starter/app.mjs text/javascript
+200 starter/render.mjs text/javascript
+200 starter/styles.css text/css
